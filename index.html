@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAMCALL — La marque de la relation client</title>
+<meta name="description" content="LAMCALL construit des centres de relation client sur mesure à Dakar : réception d'appels, prospection, fidélisation et animation de trafic depuis 10 ans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= ICON SPRITE ================= -->
+<svg class="icon-sprite" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 5h16c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1z"/><path d="M3.5 6.5 12 13l8.5-6.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 9.5h17"/><path d="M8 3v4M16 3v4"/><path d="M8.5 13.5l2 2 4-4"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-4 3.5v-3.5H4z"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h1.6c.8 0 1.4.6 1.4 1.4v2.2c0 .8-.6 1.4-1.4 1.4H4c-.6 0-1-.4-1-1v-3c0-.6.4-1 1-1z"/><path d="M20 13h-1.6c-.8 0-1.4.6-1.4 1.4v2.2c0 .8.6 1.4 1.4 1.4H20c.6 0 1-.4 1-1v-3c0-.6-.4-1-1-1z"/><path d="M18 18v.5A2.5 2.5 0 0 1 15.5 21H13"/></symbol>
+    <symbol id="i-usercheck" viewBox="0 0 24 24"><circle cx="9.5" cy="8" r="3.3"/><path d="M3.5 20c0-3.6 2.7-6 6-6s6 2.4 6 6"/><path d="M16.5 11l1.6 1.6L21 9.2"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5.5" y="4.5" width="13" height="16" rx="1.5"/><rect x="9" y="3" width="6" height="3" rx="1"/><path d="M8.5 11h7M8.5 14.5h7M8.5 18h4.5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M11 20V4M18 20v-7"/><path d="M3 20h18"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6l-6 4H3z"/><path d="M15 8.5a4 4 0 0 1 0 7"/><path d="M17.5 6a7.5 7.5 0 0 1 0 12"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 7.5h11a4 4 0 0 1 4 4v1"/><path d="M16 4.5l3 3-3 3"/><path d="M20 16.5H9a4 4 0 0 1-4-4v-1"/><path d="M8 19.5l-3-3 3-3"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3"/><circle cx="16.2" cy="9" r="2.4"/><path d="M3 20c0-3 2.5-5.3 5.5-5.3S14 17 14 20"/><path d="M14.8 14.9c2.3.2 4.2 2.1 4.2 4.6"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-9"/><path d="M15 6h6v6"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 4l9 4.5-9 4.5-9-4.5L12 4z"/><path d="M6.5 11v4.5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3V11"/><path d="M21 8.5v6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand">
+      <img src="assets/logo/logo.jpg" alt="LAMCALL" class="brand-logo">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <a href="#apropos">À propos</a>
+      <a href="#avantages">Avantages</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#references">Références</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+221767808254" class="header-phone">
+        <svg class="icon"><use href="#i-phone"/></svg>
+        <span>+221 76 780 82 54</span>
+      </a>
+      <a href="#contact" class="btn btn-primary btn-sm">Demander un devis</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="wing wing-a"></span>
+      <span class="wing wing-b"></span>
+      <div class="grain"></div>
+    </div>
+
+    <div class="wrap hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Centre de relation client · Dakar, Sénégal</p>
+        <h1>Un appel <span class="eq">=</span> un client satisfait.</h1>
+        <p class="hero-lead">Depuis dix ans, LAMCALL conçoit des centres de relation client sur mesure et aide les entreprises à transformer chaque appel, chaque contact, en expérience réussie.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Demander un devis <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a href="#prestations" class="btn btn-ghost">Découvrir nos prestations</a>
+        </div>
+
+        <dl class="hero-stats">
+          <div><dt>10 ans</dt><dd>d'expérience relation client</dd></div>
+          <div><dt>14</dt><dd>entreprises partenaires</dd></div>
+          <div><dt>Dakar</dt><dd>siège social, Sénégal</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="call-orb">
+          <span class="pulse-ring r1"></span>
+          <span class="pulse-ring r2"></span>
+          <span class="pulse-ring r3"></span>
+          <div class="call-core">
+            <svg class="icon icon-lg"><use href="#i-headset"/></svg>
+          </div>
+        </div>
+        <div class="waveform" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#apropos" class="scroll-cue" aria-label="Défiler vers le contenu">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ================= À PROPOS / HISTORIQUE ================= -->
+  <section class="section" id="apropos">
+    <div class="wrap split">
+      <div class="split-text reveal">
+        <p class="eyebrow eyebrow-dark">Notre histoire</p>
+        <h2>Une décennie au service de la relation client</h2>
+        <p>LAMCALL est une entreprise sénégalaise spécialisée dans la relation client, la création de trafic et la promotion des ventes. En dix ans, elle a construit sa réputation au Sénégal sur la qualité de service et la fiabilité de ses solutions, d'abord aux côtés de partenaires essentiellement offshore.</p>
+        <p>Nous orientons aujourd'hui notre expertise vers l'<strong>inshoring</strong>, pour aider directement les entreprises locales à gagner en performance. Notre approche place le client au centre de chaque décision : nous alignons le développement de nos services sur les besoins réels de nos partenaires, pas l'inverse.</p>
+      </div>
+
+      <div class="split-facts reveal">
+        <div class="fact-card">
+          <svg class="icon"><use href="#i-trend"/></svg>
+          <h3>Offshore → Inshoring</h3>
+          <p>Une expertise bâtie à l'international, désormais mise au service des entreprises sénégalaises.</p>
+        </div>
+        <div class="fact-card">
+          <svg class="icon"><use href="#i-usercheck"/></svg>
+          <h3>Le client au centre</h3>
+          <p>Chaque service est pensé et ajusté selon les besoins réels de nos partenaires.</p>
+        </div>
+        <div class="fact-card">
+          <svg class="icon"><use href="#i-check"/></svg>
+          <h3>Qualité &amp; fiabilité</h3>
+          <p>Une réputation construite sur dix ans de solutions fiables pour nos partenaires.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AVANTAGES / POURQUOI NOUS CHOISIR ================= -->
+  <section class="section section-tint" id="avantages">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-dark">Vos besoins en téléservices</p>
+        <h2>Ce que vous gagnez en travaillant avec LAMCALL</h2>
+        <p class="section-lead">Confier votre relation client à LAMCALL, c'est déléguer pour mieux vous concentrer sur ce qui compte.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="benefit-card reveal">
+          <svg class="icon"><use href="#i-target"/></svg>
+          <h3>Concentrez-vous sur l'essentiel</h3>
+          <p>En nous déléguant les tâches les moins rentables, votre équipe se consacre pleinement aux activités stratégiques et à forte valeur ajoutée.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <svg class="icon"><use href="#i-sparkle"/></svg>
+          <h3>Gagnez en qualité de service</h3>
+          <p>Bénéficiez d'une expertise et de compétences qui ne sont pas toujours disponibles en interne.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <svg class="icon"><use href="#i-chart"/></svg>
+          <h3>Une vision claire de vos coûts</h3>
+          <p>Suivez précisément vos dépenses de relation client, sans mauvaise surprise.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <svg class="icon"><use href="#i-repeat"/></svg>
+          <h3>Réduisez vos dépenses</h3>
+          <p>Grâce à l'automatisation des process et au partage des ressources, vos coûts d'exploitation baissent durablement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OBJECTIFS ================= -->
+  <section class="section section-dark" id="objectifs">
+    <div class="hero-bg" aria-hidden="true"><span class="wing wing-c"></span></div>
+    <div class="wrap split split-reverse">
+      <div class="split-visual reveal">
+        <ul class="checklist">
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Construire votre centre de relation client à distance, sur mesure</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Développer votre trafic et vos services</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Vous démarquer de la concurrence</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Fidéliser vos clients</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Mesurer la satisfaction de vos clients</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Gérer le flux de vos appels</span></li>
+        </ul>
+      </div>
+      <div class="split-text reveal">
+        <p class="eyebrow">Notre objectif</p>
+        <h2 class="on-dark">Être un levier sûr pour la satisfaction de vos clients</h2>
+        <p class="on-dark-muted">Chaque mission LAMCALL poursuit le même but : faire de votre relation client un avantage concret, mesurable, et durable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRESTATIONS ================= -->
+  <section class="section" id="prestations">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-dark">Nos prestations</p>
+        <h2>Un service pour chaque étape de la relation client</h2>
+        <p class="section-lead">LAMCALL est spécialisé dans l'intermédiation commerciale et les services aux entreprises, du premier contact jusqu'à la fidélisation.</p>
+      </div>
+
+      <div class="grid-4 presta-grid">
+        <article class="presta-card reveal">
+          <div class="presta-icon"><svg class="icon"><use href="#i-target"/></svg></div>
+          <h3>…prospecter</h3>
+          <ul>
+            <li><svg class="icon icon-sm"><use href="#i-calendar"/></svg>Prise de rendez-vous</li>
+            <li><svg class="icon icon-sm"><use href="#i-clipboard"/></svg>Qualification de fichier</li>
+            <li><svg class="icon icon-sm"><use href="#i-chat"/></svg>Conseil</li>
+          </ul>
+        </article>
+
+        <article class="presta-card reveal">
+          <div class="presta-icon"><svg class="icon"><use href="#i-headset"/></svg></div>
+          <h3>…assister</h3>
+          <ul>
+            <li><svg class="icon icon-sm"><use href="#i-headset"/></svg>Réception, émission d'appels</li>
+            <li><svg class="icon icon-sm"><use href="#i-usercheck"/></svg>Accueil, service client</li>
+            <li><svg class="icon icon-sm"><use href="#i-clipboard"/></svg>Enquête de satisfaction</li>
+            <li><svg class="icon icon-sm"><use href="#i-clipboard"/></svg>Prise de commandes</li>
+            <li><svg class="icon icon-sm"><use href="#i-chart"/></svg>Étude de marché</li>
+          </ul>
+        </article>
+
+        <article class="presta-card reveal">
+          <div class="presta-icon"><svg class="icon"><use href="#i-sparkle"/></svg></div>
+          <h3>…fidéliser</h3>
+          <ul>
+            <li><svg class="icon icon-sm"><use href="#i-megaphone"/></svg>Campagne commerciale</li>
+            <li><svg class="icon icon-sm"><use href="#i-repeat"/></svg>Suivi clientèle</li>
+            <li><svg class="icon icon-sm"><use href="#i-sparkle"/></svg>Innovations</li>
+          </ul>
+        </article>
+
+        <article class="presta-card reveal">
+          <div class="presta-icon"><svg class="icon"><use href="#i-users"/></svg></div>
+          <h3>…animer</h3>
+          <ul>
+            <li><svg class="icon icon-sm"><use href="#i-users"/></svg>Animation de réseau</li>
+            <li><svg class="icon icon-sm"><use href="#i-trend"/></svg>Création de trafic</li>
+            <li><svg class="icon icon-sm"><use href="#i-repeat"/></svg>Follow up</li>
+            <li><svg class="icon icon-sm"><use href="#i-cap"/></svg>Formations</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ÉQUIPE / GÉRANT ================= -->
+  <section class="section section-tint" id="equipe">
+    <div class="wrap split">
+      <div class="portrait-frame reveal">
+        <img src="assets/gerant/gerant.jpg" alt="Aboubakry Lam, Gérant de LAMCALL">
+      </div>
+      <div class="split-text reveal">
+        <p class="eyebrow eyebrow-dark">Une direction engagée</p>
+        <h2>Aboubakry Lam</h2>
+        <p class="role-tag">Gérant, LAMCALL</p>
+        <p>Fort de dix années d'expérience dans la relation client, Aboubakry Lam a fondé LAMCALL avec une conviction simple : la satisfaction du client se joue à chaque appel. Il accompagne aujourd'hui des entreprises sénégalaises et internationales dans la construction de leur centre de relation client sur mesure.</p>
+        <p>Sous sa direction, LAMCALL a fait de l'écoute et de la fidélisation client le socle de chaque mission confiée par ses partenaires.</p>
+        <a href="mailto:aboubakry.lam@kserv.sn" class="contact-chip">
+          <svg class="icon"><use href="#i-mail"/></svg> aboubakry.lam@kserv.sn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RÉFÉRENCES ================= -->
+  <section class="section" id="references">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-dark">Ils nous font confiance</p>
+        <h2>Des partenaires qui nous confient leur relation client</h2>
+      </div>
+     <div class="portrait-frame reveal">
+       <img src="assets/references/references.jpg" alt="Références">
+     </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section-dark" id="contact">
+    <div class="hero-bg" aria-hidden="true"><span class="wing wing-a"></span></div>
+    <div class="wrap split">
+      <div class="split-text reveal">
+        <p class="eyebrow">Offre financière</p>
+        <h2 class="on-dark">Demandez votre devis</h2>
+        <p class="on-dark-muted">Parlons de votre projet de relation client : décrivez-nous votre besoin, nous revenons vers vous rapidement avec une offre adaptée.</p>
+
+        <div class="contact-info">
+          <a href="mailto:aboubakry.lam@kserv.sn" class="contact-line">
+            <svg class="icon"><use href="#i-mail"/></svg> aboubakry.lam@kserv.sn
+          </a>
+          <a href="tel:+221767808254" class="contact-line">
+            <svg class="icon"><use href="#i-phone"/></svg> +221 76 780 82 54
+          </a>
+          <a href="tel:+221774594356" class="contact-line">
+            <svg class="icon"><use href="#i-phone"/></svg> +221 77 459 43 56
+          </a>
+          <div class="contact-line contact-legal">
+            <svg class="icon"><use href="#i-pin"/></svg> Dakar, Sénégal — RC SN DKR 2015 B 10561 · NINEA 005519957
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo/logo.jpg" alt="LAMCALL" class="brand-logo brand-logo-footer">
+      <p>La marque de la relation client.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Liens du site">
+      <a href="#apropos">À propos</a>
+      <a href="#avantages">Avantages</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#references">Références</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="footer-contact">
+      <a href="mailto:aboubakry.lam@kserv.sn">aboubakry.lam@kserv.sn</a>
+      <a href="tel:+221767808254">+221 76 780 82 54</a>
+      <a href="tel:+221774594356">+221 77 459 43 56</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span id="year"></span> Lamcalldkr — RC SN DKR 2015 B 10561 · NINEA 005519957. Tous droits réservés.</p>
+    <p class="footer-tag">Un appel = un client satisfait.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
